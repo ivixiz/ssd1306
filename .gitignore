@@ -1,0 +1,14 @@
+/target/
+/Cargo.lock
+**/target/
+**/build/
+**/cmake-build-*/
+**/.cache/
+**/.vscode/
+**/.settings/
+*.elf
+*.hex
+*.bin
+*.map
+compile_commands.json
+.DS_Store

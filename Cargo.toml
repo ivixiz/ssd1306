@@ -1,0 +1,18 @@
+[package]
+name = "ssd1306-control"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.81"
+license = "MIT"
+description = "no_std SSD1306 and SH1106 OLED control library"
+repository = "https://github.com/ivixiz/ssd1306"
+readme = "README.md"
+keywords = ["embedded", "oled", "ssd1306", "sh1106", "no-std"]
+categories = ["embedded", "no-std"]
+
+[lib]
+name = "ssd1306"
+path = "rust/src/lib.rs"
+
+[dependencies]
+embedded-hal = "1"
